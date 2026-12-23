@@ -1,0 +1,20 @@
+{
+  "name": "jquants_mcp",
+  "package": "jquants-mcp",
+  "version": "1.0.0",
+  "title": "مكتبة jquants_mcp للغة APL",
+  "description": "مكتبة jquants_mcp للغة APL. كلمات عربية للغة APL تلف حزمة jquants_mcp.",
+  "entry": "jquants_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jquants-mcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jquants_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jquants_mcp"
+}

@@ -1,3 +1,5 @@
+Last updated: 2026-12-23
+
 # مكتبة jquants_mcp للغة APL
 
 مكتبة jquants_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jquants_mcp`.
